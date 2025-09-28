@@ -29,6 +29,8 @@ END
 
 CREATE DATABASE labdb OWNER labuser;
 GRANT ALL PRIVILEGES ON DATABASE labdb TO labuser;
+\c labdb
+CREATE EXTENSION IF NOT EXISTS pg_stat_statements;
 EOF
 
 echo "PostgreSQL is set up and ready to use!"
